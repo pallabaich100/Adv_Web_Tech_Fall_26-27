@@ -1,0 +1,55 @@
+:global(*) { box-sizing: border-box; }
+.site { min-height: 100vh; background: #f4f7fb; color: #172033; }
+.header { background: #102a56; color: white; }
+.navInner { max-width: 1180px; margin: auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.brand { color: white; font-weight: 800; text-decoration: none; font-size: 19px; }
+.nav { display: flex; gap: 22px; flex-wrap: wrap; }
+.nav a { color: #e5edff; text-decoration: none; font-weight: 600; }
+.nav a:hover, .backLink:hover { text-decoration: underline; }
+.main { max-width: 1180px; margin: 32px auto; padding: 0 24px; min-height: calc(100vh - 150px); }
+.footer { text-align: center; padding: 22px; color: #718096; font-size: 13px; }
+.stack { display: grid; gap: 22px; }
+.hero { padding: 42px; border-radius: 18px; color: white; background: linear-gradient(120deg, #173d78, #2563a6); }
+.hero h1 { font-size: clamp(28px, 4vw, 42px); margin: 8px 0 12px; }
+.hero p { line-height: 1.65; }
+.eyebrow { color: #4775ae; font-size: 11px; letter-spacing: 1.5px; font-weight: 800; margin: 0 0 8px; }
+.hero .eyebrow { color: #c6dcff; }
+.primaryButton, .smallButton, .dropButton { display: inline-block; border: 0; border-radius: 8px; padding: 10px 16px; font-weight: 700; cursor: pointer; text-decoration: none; }
+.primaryButton { background: white; color: #173d78; margin-top: 12px; }
+.panel { background: white; border: 1px solid #e1e8f0; border-radius: 14px; padding: 24px; box-shadow: 0 5px 18px #1b35500a; }
+.panel h1 { margin: 4px 0 16px; font-size: 28px; }
+.panel h2 { margin: 0 0 18px; font-size: 21px; }
+.panel h3 { margin: 22px 0 10px; font-size: 15px; }
+.infoGrid, .detailGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+.infoGrid > div, .detailGrid > div { display: grid; gap: 6px; padding: 14px; background: #f6f8fc; border-radius: 9px; }
+.muted { color: #69788d; font-size: 13px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip, .count { background: #eaf1fc; color: #24518c; border-radius: 30px; padding: 7px 12px; font-size: 13px; font-weight: 700; }
+.rules { padding-left: 22px; line-height: 2; }
+.note { color: #69788d; font-size: 13px; line-height: 1.6; }
+.sectionHeading { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.sectionHeading h1, .sectionHeading h2 { margin: 0; }
+.tableWrap { width: 100%; overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 760px; }
+.table th { background: #eff4fa; color: #34445b; text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .4px; }
+.table th, .table td { padding: 13px 12px; border-bottom: 1px solid #e8edf3; vertical-align: middle; }
+.table tbody tr:hover { background: #fafcff; }
+.courseLink, .backLink { color: #205ba5; font-weight: 700; text-decoration: none; }
+.full { color: #b42318; background: #feeceb; padding: 5px 9px; border-radius: 20px; font-size: 12px; font-weight: 800; white-space: nowrap; }
+.available { color: #167344; background: #e7f7ee; padding: 5px 9px; border-radius: 20px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.smallButton { color: white; background: #245ba5; padding: 8px 13px; }
+.dropButton { color: #a32620; background: #fff0ef; padding: 8px 13px; }
+.creditTotal { color: #174b88; }
+.creditBar { display: flex; justify-content: space-between; margin-top: 18px; padding: 14px; background: #eff5fd; border-radius: 9px; }
+.successMessage, .errorMessage { margin-top: 16px; padding: 13px 15px; border-radius: 9px; font-weight: 650; line-height: 1.5; }
+.successMessage { background: #e8f7ee; color: #12653b; border: 1px solid #b8e5c9; }
+.errorMessage { background: #fff0ef; color: #a32620; border: 1px solid #f3c4c0; }
+.empty { padding: 18px; text-align: center; color: #718096; background: #f7f9fc; border-radius: 9px; }
+.courseCode { color: #54708f; font-weight: 700; }
+.backLink { display: inline-block; margin-bottom: 22px; }
+@media (max-width: 650px) {
+  .navInner { align-items: flex-start; flex-direction: column; }
+  .nav { gap: 15px; }
+  .main { margin: 20px auto; padding: 0 14px; }
+  .hero, .panel { padding: 20px; }
+}
